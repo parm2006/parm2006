@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/parm2006/parm2006/main/assets/pixel-header.svg" alt="Animated pixel-inspired landscape with the words Build, Play, Repeat and a little running character" width="100%" />
 </p>
 
-<h1 align="center">Hi, I'm Parth Mohnot</h1>
+<h1 align="center">Hi, I'm Parth </h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3200&pause=1000&color=6C63FF&center=true&vCenter=true&width=720&height=45&lines=ML+systems+%26+reproducible+AI+evaluation;Local-first+RAG+%26+accessibility+tools;Low-latency+desktop+%26+full-stack+software" alt="ML systems and reproducible AI evaluation, local-first RAG and accessibility tools, low-latency desktop and full-stack software" />
