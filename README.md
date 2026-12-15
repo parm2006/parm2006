@@ -48,7 +48,6 @@
   <img src="https://raw.githubusercontent.com/parm2006/parm2006/main/assets/workspace-terminal.svg" alt="A playful parth@workspace terminal cycling through ser-style questions about Conduit, Terraria pixel art, and other projects" width="100%" />
 </p>
 
-<p align="center"><sub>A little command-line easter egg, not a literal demo of the SimpleEnglishRag CLI.</sub></p>
 
 ## Tools & technologies
 
@@ -86,10 +85,6 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=parm2006&show_icons=true&hide_border=true&theme=tokyonight" alt="Parth's GitHub activity statistics" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parm2006&layout=compact&hide_border=true&theme=tokyonight" alt="Languages used across Parth's public GitHub repositories" height="165" />
-</p>
-
-<p align="center">
-  <sub>Stats reflect public GitHub activity; the projects above tell the fuller story.</sub>
 </p>
 
 ---
